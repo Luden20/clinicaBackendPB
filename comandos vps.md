@@ -1,6 +1,6 @@
 # Comandos VPS
 
-VPS: `ubuntu@148.113.149.240`
+VPS: `ubuntu@100.67.75.58`
 
 ## Túnel SSH a los paneles de PocketBase
 
@@ -9,13 +9,13 @@ Deja la terminal del túnel abierta mientras usas el panel.
 
 | App | Puerto en el VPS | Comando (desde tu PC) | Panel |
 |---|---|---|---|
-| Clínica | `127.0.0.1:8090` | `ssh -L 8090:127.0.0.1:8090 ubuntu@148.113.149.240` | http://localhost:8090/_/ |
-| Landing (luden20) | `127.0.0.1:8091` | `ssh -L 8091:127.0.0.1:8091 ubuntu@148.113.149.240` | http://localhost:8091/_/ |
+| Clínica | `127.0.0.1:8090` | `ssh -L 8090:127.0.0.1:8090 ubuntu@100.67.75.58` | http://localhost:8090/_/ |
+| Landing (luden20) | `127.0.0.1:8091` | `ssh -L 8091:127.0.0.1:8091 ubuntu@100.67.75.58` | http://localhost:8091/_/ |
 
 Los dos a la vez:
 
 ```powershell
-ssh -L 8090:127.0.0.1:8090 -L 8091:127.0.0.1:8091 ubuntu@148.113.149.240
+ssh -L 8090:127.0.0.1:8090 -L 8091:127.0.0.1:8091 ubuntu@100.67.75.58
 ```
 
 Si sale `channel N: open failed: connect failed: Connection refused`, el servicio no está corriendo:
